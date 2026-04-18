@@ -1,0 +1,21 @@
+[Unit]
+Description=rto-predictor streamlit app
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=5
+WorkingDirectory=/opt/rto-predictor
+EnvironmentFile=/opt/rto-predictor/.env
+ExecStartPre=-/usr/bin/docker rm -f rto-predictor
+ExecStart=/usr/bin/docker run --rm --name rto-predictor \
+  -p 0.0.0.0:8501:8501 \
+  -v /opt/rto-predictor/models:/app/models:ro \
+  --env-file /opt/rto-predictor/.env \
+  rto-predictor:latest
+ExecStop=/usr/bin/docker stop rto-predictor
+
+[Install]
+WantedBy=multi-user.target
