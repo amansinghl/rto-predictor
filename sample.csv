@@ -1,0 +1,2 @@
+shipment_date,from_pincode,to_pincode,is_cod,cod_value,total_price,product_value,invoice_weight,supplier_id,accounts_entity_id,consignee_phone,consignee_city,consignee_state,consignee_address,primary_product_name,item_count,total_qty
+2026-04-01,221302,452010,1,499,499,499,0.5,191,20247,9000000000,Indore,Madhya Pradesh,FLAT 402 SHYAM NAGAR INDORE,cotton kurta XL,1,1

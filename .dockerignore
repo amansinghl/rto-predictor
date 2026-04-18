@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+.git
+.gitignore
+data
+notebooks
+docs
+*.xlsx
+*.parquet
+!models/bundle.joblib
+!sample.csv
